@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "staven-hr-pep-mijn-hr-client-side-solution",
+    "id": "9ce0de9c-3b31-46b3-adb1-e48200709ccb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "staven-hr-pep-mijn-hr description"
+      },
+      "longDescription": {
+        "default": "staven-hr-pep-mijn-hr description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "staven-hr-pep-mijn-hr Feature",
+        "description": "The feature that activates elements of the staven-hr-pep-mijn-hr solution.",
+        "id": "0c258df5-fc76-4394-aed0-ad8e878c1a50",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/staven-hr-pep-mijn-hr.sppkg"
+  }
+}

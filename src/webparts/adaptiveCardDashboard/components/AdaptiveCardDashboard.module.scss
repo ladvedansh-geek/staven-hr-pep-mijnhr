@@ -1,0 +1,93 @@
+// Global font family definition - BlenderPro
+* {
+  font-family: 'BlenderPro', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+// Adaptive Cards global styling with BlenderPro font
+.ac-adaptiveCard {
+  font-family: 'BlenderPro', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+.adaptive-card-container {
+  font-family: 'BlenderPro', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  
+  * {
+    font-family: inherit;
+  }
+}
+
+.achmea-colors {
+  /* Achmea Blauw */
+  .achmea-blauw { color: #2c729c; }
+  .achmea-blauw-70 { color: #6b9cba; }
+  .achmea-blauw-40 { color: #abc7d7; }
+
+  /* Achmea Donker Groen */
+  .achmea-donker-groen { color: #3a693b; }
+  .achmea-donker-groen-70 { color: #759676; }
+  .achmea-donker-groen-40 { color: #b0c3b1; }
+
+  /* Achmea Licht Groen */
+  .achmea-licht-groen { color: #787a00; }
+  .achmea-licht-groen-70 { color: #a1a24d; }
+  .achmea-licht-groen-40 { color: #c9ca99; }
+
+  /* Achmea Fuchsia */
+  .achmea-fuchsia { color: #ba4576; }
+  .achmea-fuchsia-70 { color: #cf7c9f; }
+  .achmea-fuchsia-40 { color: #e3b5c8; }
+
+  /* Achmea Goud */
+  .achmea-goud { color: #996917; }
+  .achmea-goud-70 { color: #b8965d; }
+  .achmea-goud-40 { color: #d6c3a2; }
+
+  /* Achmea Geel */
+  .achmea-geel { color: #e6ac00; }
+  .achmea-geel-70 { color: #eec54d; }
+  .achmea-geel-40 { color: #f5de99; }
+
+  /* Achmea Oranje */
+  .achmea-oranje { color: #e57002; }
+  .achmea-oranje-70 { color: #ed9b4e; }
+  .achmea-oranje-40 { color: #f5c69a; }
+
+  /* Achmea Licht Blauw */
+  .achmea-licht-blauw { color: #00c2df; }
+  .achmea-licht-blauw-70 { color: #4dd4e9; }
+  .achmea-licht-blauw-40 { color: #99e7f2; }
+
+  /* Achmea Paars */
+  .achmea-paars { color: #3f4075; }
+  .achmea-paars-70 { color: #79799e; }
+  .achmea-paars-40 { color: #b2b3c8; }
+
+  /* Achmea Tekst Zwart */
+  .achmea-tekst-zwart { color: #333333; }
+
+  /* New Colors */
+  .achmea-signaal-rood { color: #E00000; }
+  .achmea-signaal-groen { color: #008026; }
+  .achmea-signaal-yellow-100 { color: #E5ac01; }
+  .achmea-signaal-orange-100 { color: #E37003; }
+}
+
+// Main component styles
+.adaptiveCardDashboard {
+  font-family: 'BlenderPro', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  
+  &.teams {
+    // Teams-specific styling
+    background-color: transparent;
+  }
+}
+
+.dashboardContainer {
+  font-family: inherit;
+  width: 100%;
+  padding: 16px;
+}
+
+.spfxAdaptiveDashboard {
+  font-family: inherit;
+}

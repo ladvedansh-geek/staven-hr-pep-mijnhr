@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.17.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "staven-hr-pep-mijn-hr",
+    "libraryId": "9ce0de9c-3b31-46b3-adb1-e48200709ccb",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "staven-hr-pep-mijn-hr",
+    "solutionShortDescription": "staven-hr-pep-mijn-hr description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

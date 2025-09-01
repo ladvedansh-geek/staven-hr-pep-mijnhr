@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "5c3ae6a6-2ebd-4be3-9aec-98c0555077e3",
+  "alias": "AdaptiveCardDashboardWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Adaptive Card Dashboard" },
+    "description": { "default": "Adaptive Card Dashboard WebPart to show Adaptive Cards" },
+    "officeFabricIconFontName": "ViewDashboard",
+    "properties": {
+      "description": "Adaptive Card Dashboard"
+    }
+  }]
+}
